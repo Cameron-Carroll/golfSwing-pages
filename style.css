@@ -1,0 +1,99 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f6f9fc;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  text-align: center;
+  background: linear-gradient(90deg, #0652DD, #12CBC4);
+  color: white;
+  padding: 1em 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.authors {
+  display: flex;
+  justify-content: center;
+  gap: 4em;
+  font-size: 0.9em;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1em;
+  margin: 1em;
+}
+
+section {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  padding: 1em;
+}
+
+/* Input Section */
+.input-vars h2 {
+  text-align: center;
+  color: #e17055;
+}
+
+.slider-group {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  padding: 1em;
+}
+
+label {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  color: #333;
+}
+
+input[type="range"] {
+  width: 100%;
+  accent-color: #0984e3;
+}
+
+/* Radar Chart */
+#radarChart {
+  display: block;
+  margin: 0 auto;
+}
+
+/* Output Section */
+.output-col h3 {
+  text-align: center;
+}
+
+.output-plot {
+  text-align: center;
+}
+
+.output-data {
+  margin-top: 2em;
+  text-align: center;
+  background: #f1f2f6;
+  border-radius: 8px;
+  padding: 1em;
+}
+
+.output-data p {
+  font-size: 1.2em;
+}
+
+svg text {
+  font-size: 12px;
+  fill: #555;
+}
+
+.unit {
+  color: #64748b;     /* gray tone */
+  font-size: 0.9em;
+  margin-left: 2px;
+}

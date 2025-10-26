@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>CS-5630 Final Project Golf Swing Visualization</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+
+<body>
+  <header>
+    <h3>DS-4630 / CS-5630 / Final Project</h3>
+    <h4>Golf Swing Visualization</h4>
+    <div class="authors">
+      <address>
+        <span>Cameron Carroll</span>
+        <span>carrollc1230@gmail.com</span>
+        <span>u1480634</span>
+      </address>
+      <address>
+        <span>Nate Lemonier</span>
+        <span>natelemonnier@gmail.com</span>
+        <span>u1420813</span>
+      </address>
+    </div>
+  </header>
+
+  <main class="grid-container">
+    <!-- INPUT COLUMN -->
+    <section class="input-col">
+      <div class="input-vars">
+        <h2>Input Variables</h2>
+        <div class="slider-group">     
+          <!-- when chamging  min max here make sure to also change in .js -->
+          <label>Face Angle: <span id="faceAngleVal">0</span></label>
+          <input type="range" id="faceAngle" min="-40" max="40" step="0.1" value="0">
+
+          <label>Smash Factor: <span id="smashFactorVal">1.0</span></label>
+          <input type="range" id="smashFactor" min="0" max="1.5" step="0.01" value="0.75">
+
+          <label>Attack Angle: <span id="attackAngleVal">0</span></label>
+          <input type="range" id="attackAngle" min="-13" max="13" step="0.1" value="0">
+
+          <label>Club Speed: <span id="clubSpeedVal">100</span></label>
+          <input type="range" id="clubSpeed" min="0" max="130" step="0.5" value="65">
+
+          <label>Club Path: <span id="clubPathVal">0</span></label>
+          <input type="range" id="clubPath" min="-20" max="20" step="0.1" value="0">
+        </div>
+      </div>
+
+      <div class="input-dial">
+        <h3>Input Dial Visualization</h3>
+        <svg id="radarChart" width="300" height="300"></svg>
+      </div>
+    </section>
+
+    <!-- OUTPUT COLUMN -->
+    <section class="output-col">
+      <div class="output-plot">
+        <h3>Ball Flight Path</h3>
+        <svg id="trajectoryPlot" width="500" height="300"></svg>
+      </div>
+
+      <div class="output-data">
+        <p style="color: red;">Note: This data table is a placeholder for our 3d Visualization, we are still working on figuring out the implementation of that part</p>
+        <h3>Performance Summary</h3>
+        <p>Max Height of Ball: <span id="maxHeightH">-</span> <span class="unit">yards</span></p>
+        <p>Horizontal Distance at Max Height: <span id="maxHeightD">-</span> <span class="unit">yards</span></p>
+        <p>Ball Carry: <span id="carry">-</span> <span class="unit">yards</span></p>
+        <p>Total Distance: <span id="totalDistance">–</span> <span class="unit">yards</span></p>
+        <p>Ball Speed: <span id="ballSpeed">–</span> <span class="unit">mph</span></p>
+      <div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
