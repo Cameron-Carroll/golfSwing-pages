@@ -55,7 +55,7 @@
 ##  Deployment
 
 - **Frontend:** Hosted via **GitHub Pages** at  
-`https://<your-username>.github.io/golf-swing-visualization/`     CHANGE THIS --################################################################################
+`https://github.com/Cameron-Carroll/golfSwing-pages`
 - **Backend:** Hosted via **PythonAnywhere** at  
 `https://camerondatavs.pythonanywhere.com/predict-lr`
 
